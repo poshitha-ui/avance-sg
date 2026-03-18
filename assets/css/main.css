@@ -74,7 +74,9 @@ header {
     border: 1px solid #ceceea;
     box-shadow: 0 4px 14px rgba(0, 0, 0, 0.05);
 }
-
+.dropdown-box .pb-card img{
+    filter: grayscale(1);
+}
 /* Mobile animation states */
 .menu-open #mobileMenu {
     transform: translateX(0);
